@@ -1,0 +1,16 @@
+morning_group={101,102,103,106}
+afternoon_group={103,104,105,106}
+print("UNION: ",morning_group|afternoon_group)
+print(morning_group.union(afternoon_group))
+print("Comparision:",morning_group|afternoon_group==morning_group.union(afternoon_group))
+print("INTERSECTION: ",morning_group&afternoon_group)
+print(morning_group.intersection(afternoon_group))
+print("Comparision:",morning_group&afternoon_group==morning_group.intersection(afternoon_group))
+print("DIFFERENCE of A-B: ",morning_group-afternoon_group)
+print(morning_group.difference(afternoon_group))
+print("DIFFERENCE of B-A: ",afternoon_group-morning_group)
+print(afternoon_group.difference(morning_group))
+print("Comparision of A-B and B-A:",morning_group-afternoon_group==afternoon_group.difference(morning_group))
+print("SYMMETRIC DIFFERENCE: ",morning_group^afternoon_group)
+print(morning_group.symmetric_difference(afternoon_group))
+print("Comparision:",morning_group^afternoon_group==morning_group.symmetric_difference(afternoon_group))
